@@ -37,7 +37,7 @@ async function sendMail(name, mobile, email, date, message) {
     // drsushilgoel@gmail.com, mgoeldigitalmarketing@gmail.com
     const mailOptions = {
         from: process.env.EMAILID,
-        to: "drsushilgoel@gmail.com, mgoeldigitalmarketing@gmail.com",
+        to: "ac3137221@gmail.com",
         replyTo: email,
         subject: `Form Data - ${name}`,
         html: `
@@ -62,7 +62,6 @@ async function sendMail(name, mobile, email, date, message) {
         return false;
     }
 }
-
 
 app.get("/", (req, res) => {
     res.send("Backend running successfully 🚀");
